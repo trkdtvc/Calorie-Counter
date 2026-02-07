@@ -1,2 +1,17 @@
-# Calorie-Counter
-A simple calorie counter web app built with vanilla HTML, CSS, and JavaScript. Users can set a daily calorie budget, add food and exercise entries by category, and instantly see whether they are in a calorie deficit or surplus. The app validates inputs and displays a clear nutritional summary with a reset option.
+# Calorie Counter
+
+A simple calorie counter application built with JavaScript that allows users to track daily calorie intake by adding and managing food entries.
+
+## Features
+- Add food items with calorie values
+- Calculate total calorie intake dynamically
+- Clear and reset entries
+- Simple, user-friendly interface
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+
+## Purpose
+Built as a practice project to reinforce JavaScript fundamentals such as form handling, state management, calculations, and DOM manipulation.
